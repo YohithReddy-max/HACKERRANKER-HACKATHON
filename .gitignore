@@ -1,0 +1,24 @@
+# Environment & secrets (NEVER commit API keys)
+.env
+code/.env
+**/.env
+
+# Python / virtualenv / caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+code/.cache/
+
+# Sample outputs & scratch runs
+code/sample_run_output.csv
+code/evaluation/sample_*
+
+# Agent logs, trace JSONL/staging, and submission bundles (per AGENTS.md)
+log.txt
+agent-trace/
+code/traces/
+output.csv
+*.zip
